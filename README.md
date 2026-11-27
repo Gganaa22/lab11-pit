@@ -72,7 +72,7 @@ PIT-ийн CSV ([`results/pit-start-mutations.csv`](results/pit-start-mutations.
 | B1 (assertion-ууд яг утгатай) | 45/63 | 71% | 71% | `results/pit-B1.txt` |
 | B2 (зааг утгын тестүүд) | 63/63 | **100%** | 100% | `results/pit-B2.txt` |
 
-**B1:** `assertNotNull`, `assertTrue(муж)` шалгалтуудыг `assertEquals`-оор сольж яг үсэг дүн, голч, хувийг шалгасан. Үр дүнд return value (EMPTY_RETURNS, PRIMITIVE_RETURNS), MATH, SWITCH, EQUAL_IF/ELSE мутантууд алагдаж 27% → 71% болсон. Үлдсэн 18 амьд мутант нь заагийн (`>=` → `>`, 13 ширхэг) болон зарим ORDER_IF (5 ширхэг) мутант байсан бөгөөд эдгээр нь заагийн утгын тест дутууг заасан ([`results/pit-B1-mutations.csv`](results/pit-B1-mutations.csv)).
+**B1:** `assertNotNull`, `assertTrue(муж)` шалгалтуудыг `assertEquals`-оор сольж яг үсэг дүн, голч, хувийг шалгасан. Үр дүнд return value (EMPTY_RETURNS, PRIMITIVE_RETURNS), MATH, SWITCH, EQUAL_IF/ELSE мутантууд алагдаж 27% → 71% болсон. Үлдсэн 18 амьд мутант нь заагийн (`>=` → `>`, 13 ширхэг) мутант ба `scholarship`-ийн мөр 48, 52, 53 дахь ORDER_IF (5 ширхэг) мутант байсан. Эхнийх нь заагийн утгын тест дутууг, хоёр дахь нь оролтын шалгалт болон `gpa >= 3.8 && credits >= 15`, `gpa >= 3.4 && credits >= 12` нөхцлийн дэд нөхцөл бүрийг тусад нь шалгах тест дутууг заасан ([`results/pit-B1-mutations.csv`](results/pit-B1-mutations.csv)).
 
 **B2:** 90/89.99, 80/79.99, 70/69.99, 60/59.99, 0, 100 заагийн тест, scholarship-ийн 3.8/15, 3.4/12, 3.0 заагууд, оролтын хязгаар (gpa 0 ба 4, credits 0), `hasViolation`-ийн тест, gpa-гийн switch-ийн бүх үсэг дүнгийн тест нэмж 71% → 100% болсон. Амьд мутант үлдсэнгүй ([`results/pit-B2-mutations.csv`](results/pit-B2-mutations.csv)), иймд equivalent гэж ангилах мутант олдсонгүй.
 
